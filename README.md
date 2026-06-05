@@ -17,4 +17,4 @@
 - Preparing for CompTIA Security+ certification
 
 ## 📫 Connect With Me
-- LinkedIn: (add your link here)
+- LinkedIn: https://www.linkedin.com/in/prosper-anele
