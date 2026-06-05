@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Prosper Anele 👋
 
-<!--
-**prosper-anele/prosper-anele** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity student at Birmingham City University  
+🔐 Passionate about Network Security, Ethical Hacking & Digital Systems Protection  
+🌍 Based in Birmingham, UK  
+🚀 Currently building my skills in penetration testing and cybersecurity tools
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Tools
+- Network Security
+- Linux & Command Line
+- Python (learning)
+- TryHackMe / HackTheBox (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 What I'm Working On
+- Building cybersecurity projects
+- Completing CTF challenges
+- Preparing for CompTIA Security+ certification
+
+## 📫 Connect With Me
+- LinkedIn: (add your link here)
